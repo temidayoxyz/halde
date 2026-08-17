@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#F1EADA"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#6E1E2A"/>
+
+  <path d="M150 440 L600 90 L1050 440 Z" fill="none" stroke="#B08D3A" stroke-width="3"/>
+  <path d="M150 440 L150 470 L1050 470 L1050 440 Z" fill="#6E1E2A"/>
+  <path d="M240 440 L240 360 M480 440 L480 250 M720 440 L720 250 M960 440 L960 360" stroke="#B08D3A" stroke-width="2"/>
+
+  <text x="600" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="88" fill="#471219">Weingut Halde</text>
+  <text x="600" y="350" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#B08D3A" letter-spacing="8">FAMILY WINE ESTATE — WACHAU</text>
+
+  <text x="150" y="540" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#554E48">Steep terraces, old vines, and time.</text>
+  <text x="150" y="580" font-family="'Courier New', monospace" font-size="14" fill="#948A7C" letter-spacing="3">EST. 1789 · 8 HA · 0 MACHINES ON THE SLOPES</text>
+</svg>
