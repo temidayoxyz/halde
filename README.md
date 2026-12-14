@@ -9,8 +9,8 @@ Weingut Halde is a fictional family wine estate farming the steep terraces above
 ## Design Direction
 
 - **Visual style**: Elegant estate — warm stone, deep wine, antique gold
-- **Typography**: Marcellus (refined roman serif) + Manrope (grotesque body)
-- **Palette**: Stone `#F1EADA`, Wine `#6E1E2A`, Gold `#B08D3A`
+- **Typography**: Marcellus (refined roman serif) + Source Sans 3 (sans body)
+- **Palette**: Stone `#F1EADA`, Wine `#6E1E2A`, Gold `#786028`
 - **Imagery**: Photography-led — vineyards, cellars, harvest (Pexels, stored locally)
 - **Motion**: Scroll reveals, hover zooms
 - **Architecture**: Multi-page — home (7 sections), wines, estate, contact

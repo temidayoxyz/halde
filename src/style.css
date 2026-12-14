@@ -4,11 +4,11 @@
   --surface: #F8F4EA;
   --ink: #262220;
   --ink-soft: #554E48;
-  --ink-mute: #948A7C;
+  --ink-mute: #6A6257;
   --wine: #6E1E2A;
   --wine-hover: #5A1822;
   --wine-deep: #471219;
-  --gold: #B08D3A;
+  --gold: #786028;
   --gold-hover: #9A7A2E;
   --rule: #D6CDB9;
   --rule-dark: #7A3A44;
@@ -53,6 +53,13 @@ ul { list-style: none; }
 :focus-visible {
   outline: 2px solid var(--wine);
   outline-offset: 3px;
+}
+
+.hero :focus-visible,
+.section-imgband :focus-visible,
+.section-wine :focus-visible,
+.site-footer :focus-visible {
+  outline-color: #E8C795;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -688,7 +695,7 @@ ul { list-style: none; }
 
 .footer-copy {
   font-size: 0.75rem;
-  color: #9A6770;
+  color: #C9A5AB;
 }
 
 .gh-link {
