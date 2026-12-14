@@ -93,7 +93,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Weingut Halde · Wachau</span>
+      <span class="footer-copy">© 2026 Weingut Halde, Wachau</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/halde" target="_blank" rel="noopener noreferrer" aria-label="Weingut Halde on GitHub">
         ${GH_ICON} temidayoxyz/halde
       </a>
