@@ -905,3 +905,104 @@ ul { list-style: none; }
 .contact-form textarea { min-height: 130px; resize: vertical; }
 
 .form-note { font-size: 0.78rem; color: var(--ink-mute); }
+
+/* ── Homepage hero: vineyard panel left, wine flat right ── */
+
+.hero--split {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 45% 55%;
+  align-items: stretch;
+  padding-top: 68px;
+  background: var(--wine);
+  isolation: auto;
+  overflow: visible;
+}
+
+.hero--split::after { display: none; }
+
+.hero--split .hero-media {
+  position: relative;
+  inset: auto;
+  z-index: auto;
+  overflow: hidden;
+}
+
+.hero--split .hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 32% 50%;
+  filter: none;
+}
+
+.hero--split .hero-copy {
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: clamp(3rem, 6vw, 5.5rem) var(--pad) clamp(3rem, 6vw, 5rem) clamp(2rem, 4vw, 4rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero--split .btn-solid {
+  background: var(--stone);
+  color: var(--wine-deep);
+}
+
+.hero--split .btn-solid:hover { background: var(--surface); }
+
+.hero--split .vintage-ledger {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  border-top: 1px solid var(--rule-dark);
+  font-variant-numeric: tabular-nums;
+}
+
+.hero--split .vintage-ledger a {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr auto;
+  gap: 1rem;
+  align-items: baseline;
+  min-height: 44px;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--rule-dark);
+  color: var(--stone);
+  transition: color 0.2s var(--ease);
+}
+
+.hero--split .vintage-ledger a:hover { color: #E8C795; }
+
+.hero--split .ledger-year {
+  font-weight: 700;
+  color: #E8C795;
+}
+
+.hero--split .ledger-wine {
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.hero--split .ledger-price {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (max-width: 860px) {
+  .hero--split {
+    grid-template-columns: 1fr;
+  }
+
+  .hero--split .hero-media {
+    height: 320px;
+  }
+
+  .hero--split .hero-copy {
+    padding: 2.5rem var(--pad) 3rem;
+  }
+
+  .hero--split .vintage-ledger a {
+    grid-template-columns: 3rem 1fr auto;
+    gap: 0.75rem;
+  }
+}
